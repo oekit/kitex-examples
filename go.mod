@@ -79,7 +79,7 @@ require (
 	github.com/oekit/metrics v0.4.4 // indirect
 	github.com/oekit/nns v0.14.2 // indirect
 	github.com/oekit/nns/nacos v0.2.1 // indirect
-	github.com/oekit/pkg v0.84.0 // indirect
+	github.com/oekit/pkg v0.85.0 // indirect
 	github.com/oekit/registry v0.11.5 // indirect
 	github.com/opentracing/opentracing-go v1.2.1-0.20220228012449-10b1cf09e00b // indirect
 	github.com/orcaman/concurrent-map v1.0.0 // indirect
