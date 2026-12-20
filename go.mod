@@ -9,7 +9,7 @@ require (
 	github.com/oekit/bootstrap/nacos v0.3.28
 	github.com/oekit/bootstrap/obs v0.2.29
 	github.com/oekit/core v0.23.1
-	github.com/oekit/kitex v0.11.3
+	github.com/oekit/kitex v0.12.0
 	github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel v0.7.19
 	github.com/oekit/logx v0.15.1
 	github.com/oekit/logx/kitexlog v0.1.14
@@ -65,7 +65,7 @@ require (
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0 // indirect
 	github.com/iancoleman/strcase v0.3.0 // indirect
 	github.com/jhump/protoreflect v1.19.0 // indirect
-	github.com/jhump/protoreflect/v2 v2.0.0-beta.1 // indirect
+	github.com/jhump/protoreflect/v2 v2.0.1 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/kitex-contrib/obs-opentelemetry v0.3.0 // indirect
@@ -75,16 +75,16 @@ require (
 	github.com/modern-go/reflect2 v1.0.2 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/nacos-group/nacos-sdk-go/v2 v2.3.6 // indirect
-	github.com/oekit/concurrency v0.45.0 // indirect
-	github.com/oekit/metrics v0.4.3 // indirect
-	github.com/oekit/nns v0.14.1 // indirect
-	github.com/oekit/nns/nacos v0.2.0 // indirect
-	github.com/oekit/pkg v0.76.0 // indirect
-	github.com/oekit/registry v0.11.4 // indirect
+	github.com/oekit/concurrency v0.51.0 // indirect
+	github.com/oekit/metrics v0.4.4 // indirect
+	github.com/oekit/nns v0.14.2 // indirect
+	github.com/oekit/nns/nacos v0.2.1 // indirect
+	github.com/oekit/pkg v0.84.0 // indirect
+	github.com/oekit/registry v0.11.5 // indirect
 	github.com/opentracing/opentracing-go v1.2.1-0.20220228012449-10b1cf09e00b // indirect
 	github.com/orcaman/concurrent-map v1.0.0 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
-	github.com/petermattis/goid v0.0.0-20260113132338-7c7de50cc741 // indirect
+	github.com/petermattis/goid v0.0.0-20261217195242-a75ce129392c // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/prometheus/client_golang v1.25.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
