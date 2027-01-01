@@ -3,19 +3,19 @@ module github.com/oekit/kitex-examples
 go 1.26.0
 
 require (
-	github.com/cloudwego/gopkg v0.2.1
-	github.com/cloudwego/kitex v0.16.4
-	github.com/oekit/bootstrap v0.9.2
-	github.com/oekit/bootstrap/nacos v0.3.28
-	github.com/oekit/bootstrap/obs v0.2.29
-	github.com/oekit/core v0.23.1
-	github.com/oekit/kitex v0.12.0
-	github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel v0.7.19
-	github.com/oekit/logx v0.15.1
-	github.com/oekit/logx/kitexlog v0.1.14
-	github.com/oekit/registry/nacos v0.4.2
-	github.com/oekit/registry/nacosimpl v0.3.4
-	github.com/oekit/tracing v0.7.0
+	github.com/cloudwego/gopkg v0.3.0
+	github.com/cloudwego/kitex v0.17.0
+	github.com/oekit/bootstrap v0.9.7
+	github.com/oekit/bootstrap/nacos v0.3.30
+	github.com/oekit/bootstrap/obs v0.2.30
+	github.com/oekit/core v0.25.7
+	github.com/oekit/kitex v0.17.0
+	github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel v0.7.21
+	github.com/oekit/logx v0.20.2
+	github.com/oekit/logx/kitexlog v0.1.16
+	github.com/oekit/registry/nacos v0.4.3
+	github.com/oekit/registry/nacosimpl v0.3.10
+	github.com/oekit/tracing v0.11.3
 )
 
 require (
@@ -24,7 +24,7 @@ require (
 	github.com/alibabacloud-go/darabonba-array v0.1.0 // indirect
 	github.com/alibabacloud-go/darabonba-encode-util v0.0.2 // indirect
 	github.com/alibabacloud-go/darabonba-map v0.0.2 // indirect
-	github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.7 // indirect
+	github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.8 // indirect
 	github.com/alibabacloud-go/darabonba-string v1.0.2 // indirect
 	github.com/alibabacloud-go/debug v1.0.1 // indirect
 	github.com/alibabacloud-go/kms-20160120/v3 v3.4.0 // indirect
@@ -37,14 +37,14 @@ require (
 	github.com/aliyun/aliyun-secretsmanager-client-go v1.1.5 // indirect
 	github.com/aliyun/credentials-go v1.4.15 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
-	github.com/buger/jsonparser v1.7.0 // indirect
-	github.com/bytedance/gopkg v0.1.4 // indirect
+	github.com/buger/jsonparser v1.8.0 // indirect
+	github.com/bytedance/gopkg v0.2.0 // indirect
 	github.com/bytedance/sonic v1.16.0 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
-	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
+	github.com/cenkalti/backoff/v7 v7.1.5 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/clbanning/mxj/v2 v2.7.0 // indirect
-	github.com/cloudwego/base64x v0.1.7 // indirect
+	github.com/cloudwego/base64x v0.1.8 // indirect
 	github.com/cloudwego/configmanager v0.2.3 // indirect
 	github.com/cloudwego/dynamicgo v0.9.3 // indirect
 	github.com/cloudwego/fastpb v0.0.6 // indirect
@@ -59,7 +59,7 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/golang/mock v1.6.0 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
-	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
+	github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0 // indirect
@@ -75,25 +75,25 @@ require (
 	github.com/modern-go/reflect2 v1.0.2 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/nacos-group/nacos-sdk-go/v2 v2.3.6 // indirect
-	github.com/oekit/concurrency v0.51.0 // indirect
-	github.com/oekit/metrics v0.4.4 // indirect
-	github.com/oekit/nns v0.14.2 // indirect
-	github.com/oekit/nns/nacos v0.2.1 // indirect
-	github.com/oekit/pkg v0.85.0 // indirect
-	github.com/oekit/registry v0.11.5 // indirect
+	github.com/oekit/concurrency v0.55.9 // indirect
+	github.com/oekit/metrics v0.8.5 // indirect
+	github.com/oekit/nns v0.19.3 // indirect
+	github.com/oekit/nns/nacos v0.3.1 // indirect
+	github.com/oekit/pkg v0.94.4 // indirect
+	github.com/oekit/registry v0.12.4 // indirect
 	github.com/opentracing/opentracing-go v1.2.1-0.20220228012449-10b1cf09e00b // indirect
 	github.com/orcaman/concurrent-map v1.0.0 // indirect
-	github.com/pandatix/go-abnf v0.5.5 // indirect
-	github.com/petermattis/goid v0.0.0-20261217195242-a75ce129392c // indirect
+	github.com/pandatix/go-abnf v0.6.0 // indirect
+	github.com/petermattis/goid v0.0.0-20261228125931-fce0e5ba4d8e // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/prometheus/client_golang v1.25.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.74.0 // indirect
+	github.com/prometheus/common v0.75.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
-	github.com/tidwall/gjson v1.21.3 // indirect
-	github.com/tidwall/match v1.2.0 // indirect
-	github.com/tidwall/pretty v1.3.1 // indirect
+	github.com/tidwall/gjson v1.22.4 // indirect
+	github.com/tidwall/match v1.2.3 // indirect
+	github.com/tidwall/pretty v1.4.0 // indirect
 	github.com/tjfoc/gmsm v1.4.1 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
@@ -124,8 +124,8 @@ require (
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20261214173527-5f09e1c32006 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261221170044-6871568f69e5 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5 // indirect
 	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/ini.v1 v1.68.0 // indirect
