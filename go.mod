@@ -9,7 +9,7 @@ require (
 	github.com/oekit/bootstrap/nacos v0.3.30
 	github.com/oekit/bootstrap/obs v0.2.30
 	github.com/oekit/core v0.25.7
-	github.com/oekit/kitex v0.17.0
+	github.com/oekit/kitex v0.18.0
 	github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel v0.7.21
 	github.com/oekit/logx v0.20.2
 	github.com/oekit/logx/kitexlog v0.1.16
@@ -79,7 +79,7 @@ require (
 	github.com/oekit/metrics v0.8.5 // indirect
 	github.com/oekit/nns v0.19.3 // indirect
 	github.com/oekit/nns/nacos v0.3.1 // indirect
-	github.com/oekit/pkg v0.94.4 // indirect
+	github.com/oekit/pkg v0.95.1 // indirect
 	github.com/oekit/registry v0.12.4 // indirect
 	github.com/opentracing/opentracing-go v1.2.1-0.20220228012449-10b1cf09e00b // indirect
 	github.com/orcaman/concurrent-map v1.0.0 // indirect
