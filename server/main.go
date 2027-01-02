@@ -13,7 +13,7 @@ import (
 	"github.com/oekit/core/config"
 	kitexgo "github.com/oekit/kitex"
 	kitexotel "github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel"
-	registrykitex "github.com/oekit/kitex/registry/kitex"
+	registrykitex "github.com/oekit/kitex/registry"
 	"github.com/oekit/logx"
 	kitexlog "github.com/oekit/logx/kitexlog"
 	"github.com/oekit/registry/nacos"
