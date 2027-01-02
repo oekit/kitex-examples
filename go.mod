@@ -10,7 +10,7 @@ require (
 	github.com/oekit/bootstrap/obs v0.2.30
 	github.com/oekit/core v0.25.7
 	github.com/oekit/kitex v0.18.0
-	github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel v0.7.21
+	github.com/oekit/kitex/observability/tracing/instrumentation/kitexotel v0.7.22
 	github.com/oekit/logx v0.20.2
 	github.com/oekit/logx/kitexlog v0.1.16
 	github.com/oekit/registry/nacos v0.4.3
